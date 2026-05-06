@@ -1,0 +1,6 @@
+{
+  "name": "PrivacyGuard AI",
+  "description": "Automatically detect and redact sensitive information from images using AI. Categorizes documents into various types like tax, bills, and ID proving automatically.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
